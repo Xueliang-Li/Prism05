@@ -1,0 +1,13 @@
+/node_modules/
+/.playwright-cli/
+/output/
+/checks/*.log
+*.log
+*.zip
+.env*
+*.local
+.npmrc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

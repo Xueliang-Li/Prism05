@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极昼突袭 · PRISM / 05</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./ui.css">
+</head>
+<body>
+<canvas id="view"></canvas><canvas id="hud"></canvas>
+<div id="home">
+ <header><div class="brand"><svg viewBox="0 0 48 42"><path fill="#ffbd3c" d="M0 39 22 2h8L8 39zm13 0L32 7l4 7-15 25zm14 0 11-20 10 20h-8l-2-6-3 6z"/></svg>PRISM <em>/ 05</em></div>
+ <div class="headR"><button id="help">操作指南 <kbd>H</kbd></button><button id="sound">音效　开</button></div></header>
+ <main>
+ <div class="kicker"><i></i> TACTICAL FPS　/　5 对 5</div>
+ <h1>极昼<span>突袭</span></h1>
+ <div class="role"><button id="atk">进攻方</button><button id="def">防守方</button></div>
+ <div class="line">主武器 <small>+　星火手枪</small></div>
+ <div id="weapons"></div>
+ <div class="line">战术道具 <small id="count"></small></div>
+ <div id="tools"></div><div id="explain"></div>
+ <div class="go"><button id="solo">开始人机对局 <b>»</b></button><button id="multi">在线联机</button></div>
+ </main>
+ <aside><div><b></b> POLARIS　/　07</div><strong>雪岭中继站</strong><p>两层建筑　·　双目标点　·　五局三胜</p></aside>
+ <footer><span> PRISM　 //　 V 1.0　</span><span>鼠标 + 键盘　 /　 桌面版</span></footer>
+</div>
+<section id="dialog" hidden><article>
+ <div class="row"><div class="kicker"><i></i> PRISM　/　05</div><button id="close" title="关闭">✕</button></div>
+ <div id="guide" hidden>
+  <h2>实战指南</h2>
+  <p>每队 5 人，先赢 3 局取胜。准备阶段防守方可装修，进攻方可提前挂绳。进攻方任意队员都能安包，整队共用一个装置。</p>
+  <div class="keys">
+   <span>移动 / 冲刺 / 蹲下</span><b>WASD · Shift · C</b>
+   <span>开火 / 开镜</span><b>鼠标左键 / 右键</b>
+   <span>主副武器 / 换弹</span><b>1 / 2 · R</b>
+   <span>道具一 / 二</span><b>Q / E</b>
+   <span>加固 / 挂绳 / 安包 / 拆包</span><b>长按 F</b>
+   <span>计分 / 全图 / 菜单</span><b>Tab · M · Esc</b>
+  </div>
+  <p><strong>进攻</strong>　A 区在二楼，B 区在一楼。靠近橙框外窗长按 F 挂绳，到顶按 W 翻窗或 S 下滑。在任一区内长按 F 安装，守住 38 秒。</p>
+  <p><strong>防守</strong>　对准隔墙或脚下舱盖长按 F 加固。每人 5 块板材，可重建已破坏的隔墙。装置启动后，靠近长按 F 解除。</p>
+  <p>黄叉木板可被破坏，蓝色板需要长按切割器键。打开地板舱盖后可跳落。C4 按第二次触发。阵亡后点击切换队友视角。</p>
+ </div>
+ <div id="online" hidden>
+  <h2>在线联机</h2><p>输入相同房间号加入同一对局。空位由人机接管，离线的队员会自动被替补。</p>
+  <label>玩家名称<input id="nick" maxlength="12" placeholder="访客" autocomplete="off"></label>
+  <label>房间号　/　3–10 位英文或数字<input id="room" maxlength="10" value="SNOW5" autocomplete="off"></label>
+  <p id="status"></p><button id="join" class="hot">创建或加入房间　→</button>
+ </div>
+ <div id="pause" hidden><h2 id="pausetitle">暂停演习</h2>
+  <p id="invite"></p><button id="copy" hidden>复制邀请链接</button>
+  <button class="hot" id="resume">返回对局</button>
+  <button id="tips">查看操作指南</button><button id="quit">退出至大厅</button>
+ </div>
+ <div id="finish" hidden><h2 id="winner"></h2><p id="summary"></p><button id="again" class="hot">再来一场</button><button id="back">退出至大厅</button></div>
+</article></section>
+<div id="fatal" hidden></div>
+<script src="three.min.js"></script><script src="rules.js"></script><script src="world.js"></script><script src="game.js"></script>
+</body></html>

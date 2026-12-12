@@ -1,0 +1,19 @@
+{
+  "name": "parallax5",
+  "version": "1.0.0",
+  "description": "Prism 05, two-floor browser team game",
+  "main": "server.js",
+  "scripts": {
+    "test": "node checks/verify.js",
+    "start": "node server.js",
+    "build": "node pack.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "three": "^0.160.1",
+    "ws": "^8.23.2"
+  }
+}
